@@ -1,0 +1,12 @@
+# MATLAB / Simulink generated files
+*.slxc
+*.autosave
+*.asv
+slprj/
+sccprj/
+codegen/
+*.mex*
+*.mat
+*.psdata
+*.tdms
+.DS_Store
