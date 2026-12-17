@@ -3,6 +3,16 @@
 ## Objective
 Model a switched DC-DC converter using inductor current and output voltage as states. Represent a nonlinear lamp load with resistance lookup tables for one- and two-bulb configurations.
 
+## Block diagrams
+
+These schematics show the blocks and connections saved in Simulink. The layout and labels have been redrawn for readability.
+
+### DC–DC converter draft
+
+[![DC–DC converter draft](diagrams/Exp5_Model_DCDC.png)](diagrams/Exp5_Model_DCDC.png)
+
+[Open the Simulink file](draft-model/Exp5_Model_DCDC.slx)
+
 ## Files
 - [draft-model](draft-model/): original SLX and parameter script. The SLX is an intermediate model and still contains placeholder lookup tables.
 - [model-builder](model-builder/): separate AI-assisted MATLAB script for constructing a more detailed converter model, including PWM switching, diode voltage, series resistance, state integration, and voltage/current comparison scopes.

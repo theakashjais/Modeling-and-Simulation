@@ -3,6 +3,16 @@
 ## Objective
 Model a resonant electrical circuit, compare frequency-response predictions and measured amplitude/phase points, and estimate damping from time-domain transients.
 
+## Block diagrams
+
+These schematics show the blocks and connections saved in Simulink. The layout and labels have been redrawn for readability.
+
+### RLC circuit response
+
+[![RLC circuit response](diagrams/Exp2_Model_RLC.png)](diagrams/Exp2_Model_RLC.png)
+
+[Open the Simulink file](lab-model/Exp2_Model_RLC.slx)
+
 ## Original group model
 
 The [lab-model](lab-model/) folder contains the original R2024b Simulink model and its nominal, measured and optimized parameter scripts. These are jointly developed lab files, included with permission. The model requires numeric workspace vectors `Time`, `Input` and `Output`. Use the original oscilloscope MAT recording and run its corresponding parameter script; the recorded signals and instructor import tools are not included.

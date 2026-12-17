@@ -4,6 +4,14 @@ Selected coursework from the Modeling & Simulation practical in the Autonomous V
 
 The portfolio focuses on translating physical equations into MATLAB/Simulink models, identifying parameters from measurements, and preparing simulation-to-measurement comparisons. It is an educational collection, not a production-ready automotive system.
 
+## DC motor validation
+
+The model uses recorded supply voltage to drive a geared DC motor. Two scopes compare the simulated current and shaft speed with measurements.
+
+[![Signal flow in the DC motor validation model](03-dc-motor-modeling/diagrams/Exp3_Validation.png)](03-dc-motor-modeling/)
+
+Each experiment below includes a schematic redrawn from its saved Simulink blocks and connections. Click a diagram in the experiment README for the full-size PNG.
+
 ## Experiments included
 
 | Experiment | System | Methods | Status |

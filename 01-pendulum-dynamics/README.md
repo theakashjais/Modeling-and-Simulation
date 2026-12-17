@@ -3,6 +3,22 @@
 ## Objective
 Compare a mathematical point-mass pendulum with a physical pendulum, accounting for inertia, centre of gravity and damping. Investigate steel and styrofoam test masses and prepare simulation-to-measurement comparison.
 
+## Block diagrams
+
+These schematics show the blocks and connections saved in Simulink. The layout and labels have been redrawn for readability.
+
+### Pendulum dynamics
+
+[![Pendulum dynamics](diagrams/Exp1_pendulum.png)](diagrams/Exp1_pendulum.png)
+
+[Open the Simulink file](Exp1_pendulum.slx)
+
+### Measured and simulated pendulum angle
+
+[![Measured and simulated pendulum angle](diagrams/Exp1_pendulum_validation.png)](diagrams/Exp1_pendulum_validation.png)
+
+[Open the Simulink file](Exp1_pendulum_validation.slx)
+
 ## Files
 - `Exp1_pendulum.slx`: nonlinear rotational dynamics model.
 - `Exp1_pendulum_validation.slx`: recorded angle comparison.

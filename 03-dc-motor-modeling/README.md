@@ -3,6 +3,22 @@
 ## Objective
 Model the electrical armature and mechanical drivetrain dynamics of a geared DC motor lifting a load. Use identified electrical parameters, machine constant, equivalent inertia and a friction-torque lookup table.
 
+## Block diagrams
+
+These schematics show the blocks and connections saved in Simulink. The layout and labels have been redrawn for readability.
+
+### DC motor step response
+
+[![DC motor step response](diagrams/Exp3_DC_Motor.png)](diagrams/Exp3_DC_Motor.png)
+
+[Open the Simulink file](Exp3_DC_Motor.slx)
+
+### Current and speed validation
+
+[![Current and speed validation](diagrams/Exp3_Validation.png)](diagrams/Exp3_Validation.png)
+
+[Open the Simulink file](Exp3_Validation.slx)
+
 ## Model structure
 The motor equations couple armature current, back EMF, torque and angular velocity. The mechanical part includes the equivalent inertia, load torque and experimentally estimated friction.
 
